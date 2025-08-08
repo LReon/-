@@ -92,16 +92,20 @@ void Enemy::AboveAttack() {
 
 
 	// 敵の発射
-	if (aboveTimer > 160.0f) {
-		
+	if (aboveTimer > 60.0f) {
+
 		worldTransform.translation_.y -= 0.5f;
-
+	}
+	if (aboveTimer > 80.0f) {
 		worldTransform2.translation_.y -= 0.5f;
-
+	}
+	if (aboveTimer > 100.0f) {
 		worldTransform3.translation_.y -= 0.5f;
-
+	}
+	if (aboveTimer > 120.0f) {
 		worldTransform4.translation_.y -= 0.5f;
-
+	}
+	if (aboveTimer > 140.0f) {
 		worldTransform5.translation_.y -= 0.5f;
 	}
 
@@ -164,18 +168,23 @@ if (Input::GetInstance()->TriggerKey(DIK_DOWN) && aboveFlag == 0) {
 	
 
 	// 敵の発射
-	if (belowTimer > 160.0f) {
+	if (belowTimer > 60.0f) {
 
 		worldTransform.translation_.y += 0.5f;
-
+	}
+	if (belowTimer > 80.0f) {
 		worldTransform2.translation_.y += 0.5f;
-
+	}
+	if (belowTimer > 100.0f) {
 		worldTransform3.translation_.y += 0.5f;
-
+	}
+	if (belowTimer > 120.0f) {
 		worldTransform4.translation_.y += 0.5f;
-
+	}
+	if (belowTimer > 140.0f) {
 		worldTransform5.translation_.y += 0.5f;
 	}
+	
 
 	// 敵の位置リセット
 	if (belowTimer > 190) {
